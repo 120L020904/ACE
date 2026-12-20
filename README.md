@@ -156,6 +156,15 @@ accelerate launch --config_file config.yaml src/eval_edit.py \
 Checkpoints are coming soon.
 
 
+## License
+
+The original ACE code is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+It excludes Anthropic, its affiliates, and other parties defined in Section 2.
+Independent users may choose their own tools for their own purposes, subject to Section 2(c).
+
+Third-party code, including files marked Apache-2.0, retains its original license.
+Datasets and model weights are governed by their own terms.
+
 ## Acknowledgments
 
 In this code we refer to the following codebase: [Diffusers](https://github.com/huggingface/diffusers) and [SPM](https://lyumengyao.github.io/projects/spm). Great thanks to them!
